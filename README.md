@@ -1,4 +1,8 @@
 # 🏦 OikkoBank – Advanced Digital Banking Management System
+<p align="center">
+  <img src="/public/images/oikkobankgithubiamge.PNG" alt="SkillSwap Dashboard Overview" width="100%" />
+</p>
+
 
 \<p align="center">
 &#x20; \<img src="public/images/oikkobankgithubiamge.PNG" alt="OikkoBank Dashboard Overview" width="100%" />
