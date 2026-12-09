@@ -4,14 +4,6 @@
 </p>
 
 
-\<p align="center">
-&#x20; \<img src="public/images/oikkobankgithubiamge.PNG" alt="OikkoBank Dashboard Overview" width="100%" />
-\</p>
-
-\<p align="center">   A modern, secure, and responsive digital banking management system designed to simplify banking operations for administrators, bank staff, and customers. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Next.js-Black?style=for-the-badge&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-Black?style=for-the-badge\&logo=next.js\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)" /> \</p>
-
 ## 🌐 Live Demo
 
 - **Live Website:** [https://oikko-bank-frontend.vercel.app/](https://oikko-bank-frontend.vercel.app/)
