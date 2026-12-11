@@ -3,8 +3,7 @@
   <img src="/public/images/oikkobankgithubiamge.PNG" alt="SkillSwap Dashboard Overview" width="100%" />
 </p>
 
-
-## 🌐 Live Demo
+## 🌐 Live Demo link
 
 - **Live Website:** [https://oikko-bank-frontend.vercel.app/](https://oikko-bank-frontend.vercel.app/)
 
